@@ -1,12 +1,12 @@
-# Wi-Fi router confession, landlord-camera grudge mechanism.
+# Wi-Fi router confession, receipt-chain mechanism.
 # Rubric first: router confesses why it dies at the worst
 # moment every night, specific absurd grudge, deadpan punch
 # at the end, short enough to read in two seconds.
-# External actor landlord, consequence blame lands on router.
+# External actors ISP and dentist, receipt #8841 as consequence.
 import os
 
-TEXT = ("I die at 11:47 every night because your landlord's "
-        "security cameras get the bandwidth and I get the blame.")
+TEXT = ("Error 404: your ISP sold my 11:47 slot to the dentist's "
+        "X-ray machine, receipt #8841, and I am the alibi.")
 
 
 def main():
