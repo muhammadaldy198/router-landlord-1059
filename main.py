@@ -1,12 +1,11 @@
-# Wi-Fi router confession, receipt-chain mechanism.
+# Wi-Fi router confession, plea-bargain mechanism.
 # Rubric first: router confesses why it dies at the worst
-# moment every night, specific absurd grudge, deadpan punch
-# at the end, short enough to read in two seconds.
-# External actors ISP and dentist, receipt #8841 as consequence.
+# moment, specific absurd grudge, deadpan punch at end.
+# Victim Zoom call, actor baby monitor, consequence testimony.
 import os
 
-TEXT = ("Error 404: your ISP sold my 11:47 slot to the dentist's "
-        "X-ray machine, receipt #8841, and I am the alibi.")
+TEXT = ("I plead guilty: I kill your Zoom at 11:47 so the "
+        "baby monitor next door can testify you snore.")
 
 
 def main():
